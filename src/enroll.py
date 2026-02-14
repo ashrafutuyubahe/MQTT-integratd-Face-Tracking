@@ -201,10 +201,9 @@ def main():
     auto = False
     last_auto = 0.0
 
-    cap = cv2.videoCapture(0)
+    cap = cv2.VideoCapture(0)
     if not cap.isOpened():
         raise RuntimeError("Failed to open camera.")
-
     # Create large resizable windows
     display = CameraDisplay(mode=CameraDisplay.LARGE)
     display.create_window(cfg.window_main, resizable=True)
